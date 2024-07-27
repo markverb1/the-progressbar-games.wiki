@@ -2,7 +2,7 @@ These are the guidelines for code style. Follow this or your pull request will b
 ## Spelling
 Use American English. Shortening variable names is okay if it's obvious enough what it means.
 ## Functions
-Avoid having over 3-5 parameters. They should be statically typed, like this:
+Avoid having over 7 parameters. They should be statically typed, like this:
 ```gdscript
 func func_name(name: String, select: bool = false):
     return "whatever"
@@ -38,4 +38,24 @@ var stupidity: float = 100
 ```
 If for example a variable must be an array but somebody tries to set it to a string then that stops it from happening.
 
-# More coming soon
+## Spacing
+Not following these rules will instantly get your pull request rejected.
+### Indents
+Use tabs.   ***NEVER*** use spaces. Please.
+### Oneliners
+Don't do it. It makes code incredibly hard to read.
+
+## Size
+A single line shouldn't be more than 95 characters. If a line gets too long you can split it up into multiple, like so:
+```gdscript
+func add_member(name: String, species: data.Species, likes: Array,
+                netural: Array, dislikes: Array, traits: Array):
+    bla bla bla
+```
+This breaks the rule on functions having more than 5 params.
+## Globals
+`data.gd` is the script that has all of the information about items, however it also contains enums (like for species and gender) and variables that need to be used in multiple scripts (such as teams and members). To get something from there, just use `data.variable` or for enums `data.Enum.ENUM`.
+## Art and UI Design
+Talk to @markverb1 about this on [Discord](https://discord.gg/s555fTCd47).
+## Folders
+I dunno. Do whatever. The current organization is just by filetype. (images go in root/images, fonts in root/fonts, etc etc).
