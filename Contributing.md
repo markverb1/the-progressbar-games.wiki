@@ -1,4 +1,6 @@
-These are the guidelines for code style. Follow this or your pull request will be denied.
+These are the guidelines for contributing. Follow this or your pull request will be denied.
+
+# Code
 ## Spelling
 Use American English. Shortening variable names is okay if it's obvious enough what it means.
 ## Functions
@@ -54,8 +56,12 @@ func add_member(name: String, species: data.Species, likes: Array,
 ```
 ## Globals
 `data.gd` is the script that has all of the information about items, however it also contains enums (like for species and gender) and variables that need to be used in multiple scripts (such as teams and members). To get something from there, just use `data.variable` or for enums `data.Enum.ENUM`.
-## Art and UI Design
-Talk to @markverb1 about this on [Discord](https://discord.gg/s555fTCd47).
-Pixel art is done with the light source on the top left and with the [Jehkoba64](https://lospec.com/palette-list/jehkoba64) color palette. Use 32x32 for items and 32x16 for guns. Then rotate them 45deg. Use Aseprite. Follow [these guidelines](https://pixeljoint.com/forum/forum_posts.asp?TID=11299).
+
+# Other
+## Art
+Talk to @markverb1 about this on [Discord](https://discord.gg/s555fTCd47) for more information.
+Pixel art is done with the light source on the top left and with the [Jehkoba64](https://lospec.com/palette-list/jehkoba64) color palette. Use 32x32 for items and 32x16 for guns. Guns should be rotated 45deg for the item preview, which is in 32x32. Use Aseprite. Follow [these guidelines](https://pixeljoint.com/forum/forum_posts.asp?TID=11299).
+## UI Design
+You are not allowed to do it. :trollface:
 ## Folders
 I dunno. Do whatever. The current organization is just by filetype. (images go in root/images, fonts in root/fonts, etc etc).
