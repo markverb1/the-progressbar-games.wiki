@@ -7,8 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Code-guidelines.md"
+      "Home.md"
     ]
   },
   "separator": "~",
