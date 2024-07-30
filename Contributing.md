@@ -25,7 +25,7 @@ func first_letter_is(string: String, letter: String):
 Do this instead:
 ```gdscript
 func first_letter_is(string: String, letter: String):
-    return string[0] == letter:
+    return string[0] == letter
 ```
 I'm looking at you Catamapp.
 
