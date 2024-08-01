@@ -14,3 +14,11 @@ They're from Call Of Duty Zombies.
 |![Stamin-Up](./assets/staminup.png)|Stamin-Up|+10 Perception (for scavenging)
 |![Mule Kick](./assets/mule_kick.png)|Mule Kick|3rd starting item slot.
 |![PHD Flopper](./assets/phd.png)| PHD Flopper|+10 Stress Resistance, +5 Strength.
+
+# Traits
+## How do they work?
+It's the same system as in Project Zomboid. You have to add negative perks to add positive perks. (you get trait points when adding negative perks).  
+For example, if I want to get the Gunsmith trait, I need 6 trait points. I add something like "Weak" or "Unlucky", as I will be relying mainly on firearms.  
+Some traits such as Suicidal can be lost in the course of the game, if for example something makes you very happy. (bad example I know)
+
+# More coming soon!!!
