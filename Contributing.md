@@ -1,5 +1,9 @@
 These are the guidelines for contributing. Follow this or your pull request will be denied.
 
+Also, if your name is Catamapp, your PR is getting closed. Sorry. I don't make the rules. (I actually do but uhhhhhhhh)
+# Common Sense
+![Common Sense](https://i.imgur.com/1NOv0Sr.png)  
+Catamapp can't follow this. That's why he's banned.
 # Code
 ## Spelling
 Use American English. Shortening variable names is okay if it's obvious enough what it means.
@@ -21,7 +25,7 @@ func first_letter_is(string: String, letter: String):
 Do this instead:
 ```gdscript
 func first_letter_is(string: String, letter: String):
-    return string[0] == letter:
+    return string[0] == letter
 ```
 I'm looking at you Catamapp.
 
