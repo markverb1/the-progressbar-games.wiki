@@ -17,8 +17,12 @@ They're from Call Of Duty Zombies.
 
 # Traits
 ## How do they work?
-It's the same system as in Project Zomboid. You have to add negative perks to add positive perks. (you get trait points when adding negative perks).  
+It's the same system as in Project Zomboid. You have to add negative perks to add positive perks. (you get trait points when adding negative perks).
+
 For example, if I want to get the Gunsmith trait, I need 6 trait points. I add something like "Weak" or "Unlucky", as I will be relying mainly on firearms.  
+
 Some traits such as Suicidal can be lost in the course of the game, if for example something makes you very happy. (bad example I know)
+
+Some traits are species-specific or vice-versa. Catpeople can't be master gunsmiths because they generally are bad at combat.
 
 # More coming soon!!!
