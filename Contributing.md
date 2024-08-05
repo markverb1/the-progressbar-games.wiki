@@ -59,7 +59,7 @@ func add_member(name: String, species: data.Species, likes: Array,
     bla bla bla
 ```
 ## Globals
-`data.gd` is the script that has all of the information about items, however it also contains enums (like for species and gender) and variables that need to be used in multiple scripts (such as teams and members). To get something from there, just use `data.variable` or for enums `data.Enum.ENUM`.
+`data.gd` is the script that has all of the information about items, however it also contains enums (like for species and gender) and variables that need to be used in multiple scripts (such as teams and members). To get something from there, just use `data.variable` or for enums `data.Enum.ENUM`. You can also add functions there. Just call them like `data.func()`.
 
 # Other
 ## Art
